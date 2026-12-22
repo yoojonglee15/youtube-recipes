@@ -1,5 +1,34 @@
 [
   {
+    "id": "5Q5EXG3s4Rs",
+    "videoId": "5Q5EXG3s4Rs",
+    "title": "",
+    "category": "한식",
+    "channel": "",
+    "channelUrl": "",
+    "url": "https://youtu.be/5Q5EXG3s4Rs",
+    "thumb": "thumbs/5Q5EXG3s4Rs.jpg",
+    "fav": false,
+    "time": "",
+    "servings": null,
+    "needsReview": false,
+    "reviewNote": "",
+    "memo": "",
+    "ingredients": [],
+    "steps": [
+      {
+        "text": "유튜브 영상을 참고해 조리해 주세요.",
+        "ts": null,
+        "timerMin": null,
+        "tip": null
+      }
+    ],
+    "tips": [],
+    "createdAt": 1797962934560,
+    "updatedAt": 1797962934560,
+    "playlistOrder": 1
+  },
+  {
     "id": "6Q5gLeBP3QY",
     "videoId": "6Q5gLeBP3QY",
     "title": "초간단 돼지고기 목살덮밥",
@@ -118,15 +147,15 @@
       "고기를 미리 재우지 않아도 소스를 넣고 졸여내어 15분 만에 식당 맛을 낼 수 있어요.",
       "목살 대신 앞다리살이나 삼겹살을 사용해도 잘 어울려요."
     ],
-    "createdAt": 1794500100000,
+    "createdAt": 1797962933560,
     "updatedAt": 1794500010000,
-    "playlistOrder": 1
+    "playlistOrder": 2
   },
   {
     "category": "베이킹",
     "channel": "Aroma von Brot",
     "channelUrl": "https://www.youtube.com/channel/UCMKipVlaEtQlHItaGYfE9SA",
-    "createdAt": 1794500099000,
+    "createdAt": 1797962932560,
     "fav": false,
     "id": "yLxkMxL6S4I",
     "ingredients": [
@@ -264,13 +293,13 @@
     "videoId": "yLxkMxL6S4I",
     "needsReview": false,
     "reviewNote": "",
-    "playlistOrder": 2
+    "playlistOrder": 3
   },
   {
     "category": "베이킹",
     "channel": "올드패션 Old-Fashioned bakery",
     "channelUrl": "https://www.youtube.com/channel/UCfeNRv3gLc0nnlzDQCs-qvw",
-    "createdAt": 1794500098000,
+    "createdAt": 1797962931560,
     "fav": false,
     "id": "ijTLqKEsd04",
     "ingredients": [
@@ -412,13 +441,13 @@
     "videoId": "ijTLqKEsd04",
     "needsReview": false,
     "reviewNote": "",
-    "playlistOrder": 3
+    "playlistOrder": 4
   },
   {
     "category": "디저트",
     "channel": "룸이제이",
     "channelUrl": "https://www.youtube.com/channel/UCFCDvdYHqoWGKC372oFrczQ",
-    "createdAt": 1794500097000,
+    "createdAt": 1797962930560,
     "fav": false,
     "id": "s4pyEDG7_Gw",
     "ingredients": [
@@ -494,13 +523,13 @@
     "videoId": "s4pyEDG7_Gw",
     "needsReview": false,
     "reviewNote": "",
-    "playlistOrder": 4
+    "playlistOrder": 5
   },
   {
     "category": "일식",
     "channel": "고기남자",
     "channelUrl": "https://www.youtube.com/channel/UCT3CumbFIJiW33uq0UI3zlg",
-    "createdAt": 1794500096000,
+    "createdAt": 1797962929560,
     "fav": false,
     "id": "J-lZJ42lTJU",
     "ingredients": [
@@ -602,13 +631,13 @@
     "videoId": "J-lZJ42lTJU",
     "needsReview": false,
     "reviewNote": "",
-    "playlistOrder": 5
+    "playlistOrder": 6
   },
   {
     "category": "한식",
     "channel": "요리무사",
     "channelUrl": "https://www.youtube.com/channel/UCnYZduHHeDcsLE896a9aTlQ",
-    "createdAt": 1794500095000,
+    "createdAt": 1797962928560,
     "fav": false,
     "id": "414OabeHnZ4",
     "ingredients": [
@@ -787,13 +816,13 @@
     "videoId": "414OabeHnZ4",
     "needsReview": false,
     "reviewNote": "",
-    "playlistOrder": 6
+    "playlistOrder": 7
   },
   {
     "category": "디저트",
     "channel": "양뻔뻔",
     "channelUrl": "https://www.youtube.com/channel/UC5JKvSEb8WDKz9YXSdqqOyw",
-    "createdAt": 1794500094000,
+    "createdAt": 1797962927560,
     "fav": false,
     "id": "kHDJw1xybXM",
     "ingredients": [
@@ -906,13 +935,13 @@
     "videoId": "kHDJw1xybXM",
     "needsReview": false,
     "reviewNote": "",
-    "playlistOrder": 7
+    "playlistOrder": 8
   },
   {
     "category": "베이킹",
     "channel": "쿠킹씨 Cooking See",
     "channelUrl": "https://www.youtube.com/channel/UC6cLZhS32vg4LGOJM7NuFPA",
-    "createdAt": 1794500093000,
+    "createdAt": 1797962926560,
     "fav": false,
     "id": "kiC8xyeM9rc",
     "ingredients": [
@@ -1029,13 +1058,13 @@
     "videoId": "kiC8xyeM9rc",
     "needsReview": false,
     "reviewNote": "",
-    "playlistOrder": 8
+    "playlistOrder": 9
   },
   {
     "category": "양식",
     "channel": "짠내나는아빠",
     "channelUrl": "https://www.youtube.com/channel/UC4E5fM9of4wfYhYLtJoPEmg",
-    "createdAt": 1794500092000,
+    "createdAt": 1797962925560,
     "fav": false,
     "id": "nx8tRGIjnwU",
     "ingredients": [
@@ -1156,13 +1185,13 @@
     "updatedAt": 1794499992000,
     "url": "https://youtu.be/nx8tRGIjnwU",
     "videoId": "nx8tRGIjnwU",
-    "playlistOrder": 9
+    "playlistOrder": 10
   },
   {
     "category": "양식",
     "channel": "유유댁 Yuyutime",
     "channelUrl": "https://www.youtube.com/channel/UCVEVqGIVe4sNAWkGvbN1LVw",
-    "createdAt": 1794500091000,
+    "createdAt": 1797962924560,
     "fav": false,
     "id": "hzDE0NeurvA",
     "ingredients": [
@@ -1260,13 +1289,13 @@
     "videoId": "hzDE0NeurvA",
     "needsReview": false,
     "reviewNote": "",
-    "playlistOrder": 10
+    "playlistOrder": 11
   },
   {
     "category": "한식",
     "channel": "요정엄마 fairymom",
     "channelUrl": "https://www.youtube.com/channel/UCu-lDxVxNLHN_w--hQDwyyg",
-    "createdAt": 1794500090000,
+    "createdAt": 1797962923560,
     "fav": false,
     "id": "D9jzKcu9Snc",
     "ingredients": [
@@ -1379,13 +1408,13 @@
     "updatedAt": 1794499990000,
     "url": "https://youtu.be/D9jzKcu9Snc",
     "videoId": "D9jzKcu9Snc",
-    "playlistOrder": 11
+    "playlistOrder": 12
   },
   {
     "category": "반찬",
     "channel": "추추의 한끼식사",
     "channelUrl": "https://www.youtube.com/channel/UCA_HPCVwiZZNKqQpVJWEhxA",
-    "createdAt": 1794500089000,
+    "createdAt": 1797962922560,
     "fav": false,
     "id": "KTrNzrnv0l8",
     "ingredients": [
@@ -1532,13 +1561,13 @@
     "videoId": "KTrNzrnv0l8",
     "needsReview": false,
     "reviewNote": "",
-    "playlistOrder": 12
+    "playlistOrder": 13
   },
   {
     "category": "한식",
     "channel": "딸세끼",
     "channelUrl": "https://www.youtube.com/channel/UCx4dJgrEiU00Za0_6yZxogw",
-    "createdAt": 1794500088000,
+    "createdAt": 1797962921560,
     "fav": false,
     "id": "zeHHmj05g4c",
     "ingredients": [
@@ -1642,13 +1671,13 @@
     "videoId": "zeHHmj05g4c",
     "needsReview": false,
     "reviewNote": "",
-    "playlistOrder": 13
+    "playlistOrder": 14
   },
   {
     "category": "국·찌개",
     "channel": "오메추 : 오늘의 메뉴를 추천합니다",
     "channelUrl": "https://www.youtube.com/channel/UCrSokje0qVLme9cJDsbB3sg",
-    "createdAt": 1794500087000,
+    "createdAt": 1797962920560,
     "fav": false,
     "id": "MscqV1Rx7ng",
     "ingredients": [
@@ -1763,13 +1792,13 @@
     "videoId": "MscqV1Rx7ng",
     "needsReview": false,
     "reviewNote": "",
-    "playlistOrder": 14
+    "playlistOrder": 15
   },
   {
     "category": "베이킹",
     "channel": "안젤라베이킹 Anjela baking & cooking",
     "channelUrl": "https://www.youtube.com/channel/UCNDB784j9RBI-M82Fxs8jWg",
-    "createdAt": 1794500086000,
+    "createdAt": 1797962919560,
     "fav": false,
     "id": "Db66xoB-tZw",
     "ingredients": [
@@ -1916,13 +1945,13 @@
     "videoId": "Db66xoB-tZw",
     "needsReview": false,
     "reviewNote": "",
-    "playlistOrder": 15
+    "playlistOrder": 16
   },
   {
     "category": "베이킹",
     "channel": "한신희",
     "channelUrl": "https://www.youtube.com/channel/UCtY_yQzDMksgisqdz0Dviqg",
-    "createdAt": 1794500085000,
+    "createdAt": 1797962918560,
     "fav": false,
     "id": "nN5Ac1Vb9KY",
     "ingredients": [
@@ -2045,13 +2074,13 @@
     "videoId": "nN5Ac1Vb9KY",
     "needsReview": false,
     "reviewNote": "",
-    "playlistOrder": 16
+    "playlistOrder": 17
   },
   {
     "category": "양식",
     "channel": "한신희",
     "channelUrl": "https://www.youtube.com/channel/UCtY_yQzDMksgisqdz0Dviqg",
-    "createdAt": 1794500084000,
+    "createdAt": 1797962917560,
     "fav": false,
     "id": "yGYohOeCiYQ",
     "ingredients": [
@@ -2153,13 +2182,13 @@
     "videoId": "yGYohOeCiYQ",
     "needsReview": false,
     "reviewNote": "",
-    "playlistOrder": 17
+    "playlistOrder": 18
   },
   {
     "category": "반찬",
     "channel": "첫째아들",
     "channelUrl": "https://www.youtube.com/channel/UCGL-5gylJg3G7T7epVBnhtQ",
-    "createdAt": 1794500083000,
+    "createdAt": 1797962916560,
     "fav": false,
     "id": "GVjOb4tzGWU",
     "ingredients": [
@@ -2251,13 +2280,13 @@
     "updatedAt": 1794499983000,
     "url": "https://youtu.be/GVjOb4tzGWU",
     "videoId": "GVjOb4tzGWU",
-    "playlistOrder": 18
+    "playlistOrder": 19
   },
   {
     "category": "국·찌개",
     "channel": "한신희",
     "channelUrl": "https://www.youtube.com/channel/UCtY_yQzDMksgisqdz0Dviqg",
-    "createdAt": 1794500082000,
+    "createdAt": 1797962915560,
     "fav": false,
     "id": "CSfUystjfQo",
     "ingredients": [
@@ -2344,13 +2373,13 @@
     "videoId": "CSfUystjfQo",
     "needsReview": false,
     "reviewNote": "",
-    "playlistOrder": 19
+    "playlistOrder": 20
   },
   {
     "category": "양식",
     "channel": "한신희",
     "channelUrl": "https://www.youtube.com/channel/UCtY_yQzDMksgisqdz0Dviqg",
-    "createdAt": 1794500081000,
+    "createdAt": 1797962914560,
     "fav": false,
     "id": "4i7vzGI0Mt4",
     "ingredients": [
@@ -2471,13 +2500,13 @@
     "videoId": "4i7vzGI0Mt4",
     "needsReview": false,
     "reviewNote": "",
-    "playlistOrder": 20
+    "playlistOrder": 21
   },
   {
     "category": "중식",
     "channel": "따라해봄",
     "channelUrl": "https://www.youtube.com/channel/UC4ANesRa-Pidx5-NeH5EyKA",
-    "createdAt": 1794500080000,
+    "createdAt": 1797962913560,
     "fav": false,
     "id": "nX_2cjdXoIA",
     "ingredients": [
@@ -2596,13 +2625,13 @@
     "updatedAt": 1794499980000,
     "url": "https://youtu.be/nX_2cjdXoIA",
     "videoId": "nX_2cjdXoIA",
-    "playlistOrder": 21
+    "playlistOrder": 22
   },
   {
     "category": "양식",
     "channel": "열무 집밥",
     "channelUrl": "https://www.youtube.com/channel/UCGiSDmdvXU-mu-0RdR-VsYw",
-    "createdAt": 1794500079000,
+    "createdAt": 1797962912560,
     "fav": false,
     "id": "xomRCgPplkU",
     "ingredients": [
@@ -2682,13 +2711,13 @@
     "updatedAt": 1794499979000,
     "url": "https://youtu.be/xomRCgPplkU",
     "videoId": "xomRCgPplkU",
-    "playlistOrder": 22
+    "playlistOrder": 23
   },
   {
     "category": "양식",
     "channel": "스페인한끼",
     "channelUrl": "https://www.youtube.com/channel/UC8_Zo3amQqYhHmLqvSVCE4A",
-    "createdAt": 1794500078000,
+    "createdAt": 1797962911560,
     "fav": false,
     "id": "XuEcNdd3dZQ",
     "ingredients": [
@@ -2824,13 +2853,13 @@
     "updatedAt": 1794499978000,
     "url": "https://youtu.be/XuEcNdd3dZQ",
     "videoId": "XuEcNdd3dZQ",
-    "playlistOrder": 23
+    "playlistOrder": 24
   },
   {
     "category": "양식",
     "channel": "샐러드부부",
     "channelUrl": "https://www.youtube.com/channel/UCcmbUGPcC-vjPp5XgensWnA",
-    "createdAt": 1794500077000,
+    "createdAt": 1797962910560,
     "fav": false,
     "id": "9CdUTM2xC-k",
     "ingredients": [
@@ -2943,13 +2972,13 @@
     "videoId": "9CdUTM2xC-k",
     "needsReview": false,
     "reviewNote": "",
-    "playlistOrder": 24
+    "playlistOrder": 25
   },
   {
     "category": "양식",
     "channel": "허슐 heochef",
     "channelUrl": "https://www.youtube.com/channel/UCYv7pCFezcTWv5qMtyMRa2A",
-    "createdAt": 1794500076000,
+    "createdAt": 1797962909560,
     "fav": false,
     "id": "6Kl8k1yasEE",
     "ingredients": [
@@ -3039,13 +3068,13 @@
     "updatedAt": 1794499976000,
     "url": "https://youtu.be/6Kl8k1yasEE",
     "videoId": "6Kl8k1yasEE",
-    "playlistOrder": 25
+    "playlistOrder": 26
   },
   {
     "category": "양식",
     "channel": "메종플레장 Maison Plaisant",
     "channelUrl": "https://www.youtube.com/channel/UCfcptEkU3MbGH4OTHOCvV_g",
-    "createdAt": 1794500075000,
+    "createdAt": 1797962908560,
     "fav": false,
     "id": "0tjnjPG38M4",
     "ingredients": [
@@ -3168,13 +3197,13 @@
     "videoId": "0tjnjPG38M4",
     "needsReview": false,
     "reviewNote": "",
-    "playlistOrder": 26
+    "playlistOrder": 27
   },
   {
     "category": "양식",
     "channel": "온유테이블 Onyutable",
     "channelUrl": "https://www.youtube.com/channel/UCI7wiDydsB5kWO8vOK903WQ",
-    "createdAt": 1794500074000,
+    "createdAt": 1797962907560,
     "fav": false,
     "id": "wSIDL8FUcOQ",
     "ingredients": [
@@ -3288,13 +3317,13 @@
     "updatedAt": 1794499974000,
     "url": "https://youtu.be/wSIDL8FUcOQ",
     "videoId": "wSIDL8FUcOQ",
-    "playlistOrder": 27
+    "playlistOrder": 28
   },
   {
     "category": "양식",
     "channel": "달밤요리_초코슬",
     "channelUrl": "https://www.youtube.com/channel/UCMzUq4AGzAfX49pXBvlfOnw",
-    "createdAt": 1794500073000,
+    "createdAt": 1797962906560,
     "fav": false,
     "id": "Yr51Zrg_E2Q",
     "ingredients": [
@@ -3422,13 +3451,13 @@
     "videoId": "Yr51Zrg_E2Q",
     "needsReview": false,
     "reviewNote": "",
-    "playlistOrder": 28
+    "playlistOrder": 29
   },
   {
     "category": "양식",
     "channel": "매일맛나 delicious day",
     "channelUrl": "https://www.youtube.com/channel/UCFiYPUhUzLKoi-cZ0AwpjLA",
-    "createdAt": 1794500072000,
+    "createdAt": 1797962905560,
     "fav": false,
     "id": "pv7NKU97eG8",
     "ingredients": [
@@ -3592,13 +3621,13 @@
     "videoId": "pv7NKU97eG8",
     "needsReview": false,
     "reviewNote": "",
-    "playlistOrder": 29
+    "playlistOrder": 30
   },
   {
     "category": "한식",
     "channel": "아하부장_JOHNCOOK",
     "channelUrl": "https://www.youtube.com/channel/UCC7gQKTDa3VHZA4GoCAygUA",
-    "createdAt": 1794500071000,
+    "createdAt": 1797962904560,
     "fav": false,
     "id": "tjDklZQbr_w",
     "ingredients": [
@@ -3761,13 +3790,13 @@
     "videoId": "tjDklZQbr_w",
     "needsReview": false,
     "reviewNote": "",
-    "playlistOrder": 30
+    "playlistOrder": 31
   },
   {
     "category": "한식",
     "channel": "전국집밥자랑",
     "channelUrl": "https://www.youtube.com/channel/UCY60BF0M8RkXvmMQeKp2PSg",
-    "createdAt": 1794500070000,
+    "createdAt": 1797962903560,
     "fav": false,
     "id": "eOCAyed5EAw",
     "ingredients": [
@@ -3859,13 +3888,13 @@
     "updatedAt": 1794499970000,
     "url": "https://youtu.be/eOCAyed5EAw",
     "videoId": "eOCAyed5EAw",
-    "playlistOrder": 31
+    "playlistOrder": 32
   },
   {
     "category": "베이킹",
     "channel": "생활작가",
     "channelUrl": "https://www.youtube.com/channel/UCwgbutnZiRGBCuAI6Eu2e3A",
-    "createdAt": 1794500069000,
+    "createdAt": 1797962902560,
     "fav": false,
     "id": "UTtzPxLxtQ8",
     "ingredients": [
@@ -3974,13 +4003,13 @@
     "videoId": "UTtzPxLxtQ8",
     "needsReview": false,
     "reviewNote": "",
-    "playlistOrder": 32
+    "playlistOrder": 33
   },
   {
     "category": "한식",
     "channel": "전국집밥자랑",
     "channelUrl": "https://www.youtube.com/channel/UCY60BF0M8RkXvmMQeKp2PSg",
-    "createdAt": 1794500068000,
+    "createdAt": 1797962901560,
     "fav": false,
     "id": "OUSlr77aRYA",
     "ingredients": [
@@ -4075,13 +4104,13 @@
     "updatedAt": 1794499968000,
     "url": "https://youtu.be/OUSlr77aRYA",
     "videoId": "OUSlr77aRYA",
-    "playlistOrder": 33
+    "playlistOrder": 34
   },
   {
     "category": "디저트",
     "channel": "원쿡",
     "channelUrl": "https://www.youtube.com/channel/UCqQg1JuH8E_cgzswTFMwRXw",
-    "createdAt": 1794500067000,
+    "createdAt": 1797962900560,
     "fav": false,
     "id": "z7jLUWCS3xU",
     "ingredients": [
@@ -4148,13 +4177,13 @@
     "videoId": "z7jLUWCS3xU",
     "needsReview": false,
     "reviewNote": "",
-    "playlistOrder": 34
+    "playlistOrder": 35
   },
   {
     "category": "기타",
     "channel": "공격수셰프 Striker chef",
     "channelUrl": "https://www.youtube.com/channel/UC2IIBYSTMSvJaK2UJzCC06g",
-    "createdAt": 1794500066000,
+    "createdAt": 1797962899560,
     "fav": false,
     "id": "A89ywdPy1UM",
     "ingredients": [
@@ -4247,13 +4276,13 @@
     "videoId": "A89ywdPy1UM",
     "needsReview": false,
     "reviewNote": "",
-    "playlistOrder": 35
+    "playlistOrder": 36
   },
   {
     "category": "한식",
     "channel": "다빈테이블",
     "channelUrl": "https://www.youtube.com/channel/UCnrqKFNk78UNfW35RgtAnEQ",
-    "createdAt": 1794500065000,
+    "createdAt": 1797962898560,
     "fav": false,
     "id": "isb4k0xznkE",
     "ingredients": [
@@ -4351,13 +4380,13 @@
     "updatedAt": 1794499965000,
     "url": "https://youtu.be/isb4k0xznkE",
     "videoId": "isb4k0xznkE",
-    "playlistOrder": 36
+    "playlistOrder": 37
   },
   {
     "category": "중식",
     "channel": "고기남자",
     "channelUrl": "https://www.youtube.com/channel/UCT3CumbFIJiW33uq0UI3zlg",
-    "createdAt": 1794500064000,
+    "createdAt": 1797962897560,
     "fav": false,
     "id": "yLLWcLyI0Vw",
     "ingredients": [
@@ -4460,13 +4489,13 @@
     "updatedAt": 1794499964000,
     "url": "https://youtu.be/yLLWcLyI0Vw",
     "videoId": "yLLWcLyI0Vw",
-    "playlistOrder": 37
+    "playlistOrder": 38
   },
   {
     "category": "베이킹",
     "channel": "테이블.현 | 현아줌마 집밥•살림",
     "channelUrl": "https://www.youtube.com/channel/UCVpVrVhje7qI792OKeUC4qQ",
-    "createdAt": 1794500063000,
+    "createdAt": 1797962896560,
     "fav": false,
     "id": "d8KFnl_SkkY",
     "ingredients": [
@@ -4544,13 +4573,13 @@
     "updatedAt": 1794499963000,
     "url": "https://youtu.be/d8KFnl_SkkY",
     "videoId": "d8KFnl_SkkY",
-    "playlistOrder": 38
+    "playlistOrder": 39
   },
   {
     "category": "한식",
     "channel": "성시경 SUNG SI KYUNG",
     "channelUrl": "https://www.youtube.com/channel/UCl23-Cci_SMqyGXE1T_LYUg",
-    "createdAt": 1794500062000,
+    "createdAt": 1797962895560,
     "fav": false,
     "id": "lMSjisuPbm4",
     "ingredients": [
@@ -4670,13 +4699,13 @@
     "videoId": "lMSjisuPbm4",
     "needsReview": false,
     "reviewNote": "",
-    "playlistOrder": 39
+    "playlistOrder": 40
   },
   {
     "category": "베이킹",
     "channel": "진영 Jinyeong",
     "channelUrl": "https://www.youtube.com/channel/UChfxoByZrwg2Qu0pY_Qv9kA",
-    "createdAt": 1794500061000,
+    "createdAt": 1797962894560,
     "fav": false,
     "id": "DZBqTysR7AE",
     "ingredients": [
@@ -4810,13 +4839,13 @@
     "updatedAt": 1794499961000,
     "url": "https://youtu.be/DZBqTysR7AE",
     "videoId": "DZBqTysR7AE",
-    "playlistOrder": 40
+    "playlistOrder": 41
   },
   {
     "category": "한식",
     "channel": "킴서울 Kimseoul",
     "channelUrl": "https://www.youtube.com/channel/UCokVA1lCR_ZsieE8xx5f8hw",
-    "createdAt": 1794500060000,
+    "createdAt": 1797962893560,
     "fav": false,
     "id": "HDnZV_5QdgU",
     "ingredients": [
@@ -4950,13 +4979,13 @@
     "videoId": "HDnZV_5QdgU",
     "needsReview": false,
     "reviewNote": "",
-    "playlistOrder": 41
+    "playlistOrder": 42
   },
   {
     "category": "베이킹",
     "channel": "곰쓰 쉬운 베이킹 Gom's Easy Baking",
     "channelUrl": "https://www.youtube.com/channel/UCrJ0RPeCjQcwvJJHtpKHHAA",
-    "createdAt": 1794500059000,
+    "createdAt": 1797962892560,
     "fav": false,
     "id": "F_DdCE-zeOg",
     "ingredients": [
@@ -5087,13 +5116,13 @@
     "videoId": "F_DdCE-zeOg",
     "needsReview": false,
     "reviewNote": "",
-    "playlistOrder": 42
+    "playlistOrder": 43
   },
   {
     "category": "베이킹",
     "channel": "식탁일기 table diary",
     "channelUrl": "https://www.youtube.com/channel/UCemFUqq5jad1f258HrPS5rg",
-    "createdAt": 1794500058000,
+    "createdAt": 1797962891560,
     "fav": false,
     "id": "rj81LTjAjBU",
     "ingredients": [
@@ -5264,110 +5293,13 @@
     "videoId": "rj81LTjAjBU",
     "needsReview": false,
     "reviewNote": "",
-    "playlistOrder": 43
-  },
-  {
-    "category": "양식",
-    "channel": "꾸러미",
-    "channelUrl": "https://www.youtube.com/channel/UCBwCh5s5f6P58O6F9SkZUjw",
-    "createdAt": 1794500057000,
-    "fav": false,
-    "id": "gOViJyuVGWQ",
-    "ingredients": [
-      {
-        "amount": "1컵",
-        "group": "드레싱",
-        "name": "올리브오일"
-      },
-      {
-        "amount": "1작은술",
-        "group": "드레싱",
-        "name": "마늘"
-      },
-      {
-        "amount": "3작은술",
-        "group": "드레싱",
-        "name": "꿀"
-      },
-      {
-        "amount": "3작은술",
-        "group": "드레싱",
-        "name": "레몬즙"
-      },
-      {
-        "amount": "1작은술",
-        "group": "드레싱",
-        "name": "디종 머스터드"
-      },
-      {
-        "amount": "2작은술 (영상 확인)",
-        "group": "드레싱",
-        "name": "소금"
-      },
-      {
-        "amount": "",
-        "group": "샐러드",
-        "name": "루꼴라"
-      },
-      {
-        "amount": "",
-        "group": "샐러드",
-        "name": "파르미지아노 치즈"
-      },
-      {
-        "amount": "",
-        "group": "샐러드",
-        "name": "사과"
-      },
-      {
-        "amount": "",
-        "group": "샐러드",
-        "name": "블루베리"
-      },
-      {
-        "amount": "",
-        "group": "샐러드",
-        "name": "견과류"
-      }
-    ],
-    "memo": "",
-    "needsReview": false,
-    "reviewNote": "",
-    "servings": null,
-    "steps": [
-      {
-        "text": "드레싱 재료를 모두 섞어요.",
-        "timerMin": null,
-        "tip": null,
-        "ts": "0:00"
-      },
-      {
-        "text": "파르미지아노 치즈를 강판에 갈고 사과를 썰어요.",
-        "timerMin": null,
-        "tip": null,
-        "ts": "0:10"
-      },
-      {
-        "text": "루꼴라, 사과, 블루베리, 견과류, 치즈를 담고 드레싱을 뿌려요.",
-        "timerMin": null,
-        "tip": null,
-        "ts": "0:15"
-      }
-    ],
-    "thumb": "thumbs/gOViJyuVGWQ.jpg",
-    "time": "약 10분",
-    "tips": [],
-    "title": "강주은 사과 루꼴라 샐러드",
-    "updatedAt": 1794499957000,
-    "url": "https://youtu.be/gOViJyuVGWQ",
-    "videoId": "gOViJyuVGWQ",
     "playlistOrder": 44
   },
   {
     "category": "디저트",
     "channel": "조이앤베이킹 Joy n Baking",
     "channelUrl": "https://www.youtube.com/channel/UCBuJNUEcoLiSg7fQvxItpYw",
-    "createdAt": 1794500056000,
+    "createdAt": 1797962890560,
     "fav": false,
     "id": "U6pdm3Yl2n0",
     "ingredients": [
@@ -5484,7 +5416,7 @@
     "category": "베이킹",
     "channel": "J'adore자도르",
     "channelUrl": "https://www.youtube.com/channel/UCh7eZRa60GaY719mThEuakQ",
-    "createdAt": 1794500055000,
+    "createdAt": 1797962889560,
     "fav": false,
     "id": "pePLq1Zu5BA",
     "ingredients": [
@@ -5582,7 +5514,7 @@
     "category": "일식",
     "channel": "살림팝",
     "channelUrl": "https://www.youtube.com/channel/UCqp72t-eSw3AFSesyjzk59g",
-    "createdAt": 1794500054000,
+    "createdAt": 1797962888560,
     "fav": false,
     "id": "Idjw_KE4Vik",
     "ingredients": [
@@ -5665,7 +5597,7 @@
     "category": "일식",
     "channel": "김진순 점심시간",
     "channelUrl": "https://www.youtube.com/channel/UC9She1e6OWUpwJpwZtbqhjQ",
-    "createdAt": 1794500053000,
+    "createdAt": 1797962887560,
     "fav": false,
     "id": "cp30u0NKiJ4",
     "ingredients": [
@@ -5759,7 +5691,7 @@
     "category": "베이킹",
     "channel": "오늘도 베이킹 Baking again today",
     "channelUrl": "https://www.youtube.com/channel/UCeOwi85w01FOOi9VGOdlRaA",
-    "createdAt": 1794500052000,
+    "createdAt": 1797962886560,
     "fav": false,
     "id": "-ZsHmu45Sio",
     "ingredients": [
@@ -5903,7 +5835,7 @@
     "category": "일식",
     "channel": "유지만 yuziman",
     "channelUrl": "https://www.youtube.com/channel/UCslni4iVQ-e784AU83eVcnQ",
-    "createdAt": 1794500051000,
+    "createdAt": 1797962885560,
     "fav": false,
     "id": "rX7tvm_viIA",
     "ingredients": [
@@ -6007,7 +5939,7 @@
     "category": "반찬",
     "channel": "따라쿡",
     "channelUrl": "https://www.youtube.com/channel/UCbMn-eob60exx4gBRVSQmTQ",
-    "createdAt": 1794500050000,
+    "createdAt": 1797962884560,
     "fav": false,
     "id": "cBgSaFp4Kho",
     "ingredients": [
@@ -6135,7 +6067,7 @@
     "category": "양식",
     "channel": "공격수셰프 Striker chef",
     "channelUrl": "https://www.youtube.com/channel/UC2IIBYSTMSvJaK2UJzCC06g",
-    "createdAt": 1794500049000,
+    "createdAt": 1797962883560,
     "fav": false,
     "id": "LYw1zKMyM4s",
     "ingredients": [
@@ -6239,7 +6171,7 @@
     "category": "양식",
     "channel": "유지만 yuziman",
     "channelUrl": "https://www.youtube.com/channel/UCslni4iVQ-e784AU83eVcnQ",
-    "createdAt": 1794500048000,
+    "createdAt": 1797962882560,
     "fav": false,
     "id": "wepwfXk1mok",
     "ingredients": [
@@ -6351,7 +6283,7 @@
     "category": "반찬",
     "channel": "따뜻한 여사 kind lady",
     "channelUrl": "https://www.youtube.com/channel/UCnRZ1vs3L0lqkZ-fgrGUrFA",
-    "createdAt": 1794500047000,
+    "createdAt": 1797962881560,
     "fav": false,
     "id": "bwdox2O-t4I",
     "ingredients": [
@@ -6466,7 +6398,7 @@
     "category": "일식",
     "channel": "부부엌",
     "channelUrl": "https://www.youtube.com/channel/UCoKx23LsXtl_KGqvXKqNQLA",
-    "createdAt": 1794500046000,
+    "createdAt": 1797962880560,
     "fav": false,
     "id": "u8ko8TW_QO4",
     "ingredients": [
@@ -6574,7 +6506,7 @@
     "category": "일식",
     "channel": "카페동이, 오늘의 밥상",
     "channelUrl": "https://www.youtube.com/channel/UCk_U4I29LLnSg_qii2knU-w",
-    "createdAt": 1794500045000,
+    "createdAt": 1797962879560,
     "fav": false,
     "id": "bGSpIKMpKiA",
     "ingredients": [
@@ -6707,7 +6639,7 @@
     "category": "일식",
     "channel": "지구는 배고파",
     "channelUrl": "https://www.youtube.com/channel/UC1vDykzYIPWVsIyZ4jZX9rQ",
-    "createdAt": 1794500044000,
+    "createdAt": 1797962878560,
     "fav": false,
     "id": "Z7z0wW62obE",
     "ingredients": [
@@ -6834,7 +6766,7 @@
     "category": "한식",
     "channel": "요리하는 최도끼",
     "channelUrl": "https://www.youtube.com/channel/UCOWYy7riLhgsruwg0QRJ4Rg",
-    "createdAt": 1794500043000,
+    "createdAt": 1797962877560,
     "fav": false,
     "id": "MRbACNyWF-o",
     "ingredients": [
@@ -6932,7 +6864,7 @@
     "category": "한식",
     "channel": "은마이테이블 eunmytable",
     "channelUrl": "https://www.youtube.com/channel/UCMDj1XH9SFtG9kK1JDfLeyw",
-    "createdAt": 1794500042000,
+    "createdAt": 1797962876560,
     "fav": false,
     "id": "jWwqmmlGYWY",
     "ingredients": [
@@ -7070,7 +7002,7 @@
     "category": "기타",
     "channel": "지식 쇼츠",
     "channelUrl": "https://www.youtube.com/channel/UC-eCHM4rq6Q1WqgMMzVdFGw",
-    "createdAt": 1794500041000,
+    "createdAt": 1797962875560,
     "fav": false,
     "id": "gtyPAPLPtiE",
     "ingredients": [
@@ -7148,7 +7080,7 @@
     "category": "한식",
     "channel": "딸을 위한 레시피 Recipes for daughters",
     "channelUrl": "https://www.youtube.com/channel/UC37fRkl_iIjDAr9pf0FFzGA",
-    "createdAt": 1794500040000,
+    "createdAt": 1797962874560,
     "fav": false,
     "id": "NROatM-m4N8",
     "ingredients": [
@@ -7282,7 +7214,7 @@
     "category": "일식",
     "channel": "모월식당",
     "channelUrl": "https://www.youtube.com/channel/UC2FkJUYBARUw77kaZItlIgA",
-    "createdAt": 1794500039000,
+    "createdAt": 1797962873560,
     "fav": false,
     "id": "e4mbEp3y_t4",
     "ingredients": [
@@ -7407,7 +7339,7 @@
     "category": "일식",
     "channel": "모월식당",
     "channelUrl": "https://www.youtube.com/channel/UC2FkJUYBARUw77kaZItlIgA",
-    "createdAt": 1794500038000,
+    "createdAt": 1797962872560,
     "fav": false,
     "id": "IQg-wZIdgSM",
     "ingredients": [
@@ -7510,7 +7442,7 @@
     "category": "디저트",
     "channel": "Calorie restaurant칼로리 식당",
     "channelUrl": "https://www.youtube.com/channel/UC4485ilDR3hfZe83lvUZYVA",
-    "createdAt": 1794500037000,
+    "createdAt": 1797962871560,
     "fav": false,
     "id": "j7bPT3Prd_c",
     "ingredients": [
@@ -7628,7 +7560,7 @@
     "category": "디저트",
     "channel": "Cooking tree 쿠킹트리",
     "channelUrl": "https://www.youtube.com/channel/UCtby6rJtBGgUm-2oD_E7bzw",
-    "createdAt": 1794500036000,
+    "createdAt": 1797962870560,
     "fav": false,
     "id": "vCtYMS-vYvI",
     "ingredients": [
@@ -7755,7 +7687,7 @@
     "category": "한식",
     "channel": "오메추 : 오늘의 메뉴를 추천합니다",
     "channelUrl": "https://www.youtube.com/channel/UCrSokje0qVLme9cJDsbB3sg",
-    "createdAt": 1794500035000,
+    "createdAt": 1797962869560,
     "fav": false,
     "id": "R3Ng8YdYe30",
     "ingredients": [
@@ -7871,7 +7803,7 @@
     "category": "디저트",
     "channel": "쿠킹하루 Cooking Haru",
     "channelUrl": "https://www.youtube.com/channel/UCC8bTxyN2ZCfMzS_JAEClfA",
-    "createdAt": 1794500034000,
+    "createdAt": 1797962868560,
     "fav": false,
     "id": "cz01cNAS5r4",
     "ingredients": [
@@ -7960,7 +7892,7 @@
     "category": "반찬",
     "channel": "식감일",
     "channelUrl": "https://www.youtube.com/channel/UCZXPInkbd0nD7JB0lPfYFBg",
-    "createdAt": 1794500033000,
+    "createdAt": 1797962867560,
     "fav": false,
     "id": "XF1sPOzy2Kg",
     "ingredients": [
@@ -8048,7 +7980,7 @@
     "category": "반찬",
     "channel": "임성근 임짱TV",
     "channelUrl": "https://www.youtube.com/channel/UCRMWrRIcsVtOVKuIvC4Icvg",
-    "createdAt": 1794500032000,
+    "createdAt": 1797962866560,
     "fav": false,
     "id": "Aa347eMFIhs",
     "ingredients": [
@@ -8132,7 +8064,7 @@
     "category": "한식",
     "channel": "추추의 한끼식사",
     "channelUrl": "https://www.youtube.com/channel/UCA_HPCVwiZZNKqQpVJWEhxA",
-    "createdAt": 1794500031000,
+    "createdAt": 1797962865560,
     "fav": false,
     "id": "zsqSCs4esEo",
     "ingredients": [
@@ -8257,7 +8189,7 @@
     "category": "한식",
     "channel": "모트리",
     "channelUrl": "https://www.youtube.com/channel/UCBjXJI4DytKPrax5UBut0Pw",
-    "createdAt": 1794500030000,
+    "createdAt": 1797962864560,
     "fav": false,
     "id": "K9AbanYLzJY",
     "ingredients": [
@@ -8361,7 +8293,7 @@
     "category": "디저트",
     "channel": "빵별",
     "channelUrl": "https://www.youtube.com/channel/UCN8KgL5XZ6ZsA5WGSdfJCkQ",
-    "createdAt": 1794500029000,
+    "createdAt": 1797962863560,
     "fav": false,
     "id": "UGs1pwQ8dbQ",
     "ingredients": [
@@ -8436,7 +8368,7 @@
     "category": "일식",
     "channel": "따뜻한 집밥 | 만들기 쉬운요리",
     "channelUrl": "https://www.youtube.com/channel/UCwY8giWINudhGBSlwG87NYQ",
-    "createdAt": 1794500028000,
+    "createdAt": 1797962862560,
     "fav": false,
     "id": "Kp4lDQv47sI",
     "ingredients": [
@@ -8567,7 +8499,7 @@
     "category": "일식",
     "channel": "릴리쿡",
     "channelUrl": "https://www.youtube.com/channel/UCV7trbjGinsfa29mc-YDB6Q",
-    "createdAt": 1794500027000,
+    "createdAt": 1797962861560,
     "fav": false,
     "id": "dOmABdmlfBg",
     "ingredients": [
@@ -8661,7 +8593,7 @@
     "category": "중식",
     "channel": "라면남자",
     "channelUrl": "https://www.youtube.com/channel/UC8PrN9T9IdNjbK1hOtN1AxA",
-    "createdAt": 1794500026000,
+    "createdAt": 1797962860560,
     "fav": false,
     "id": "UBX1-h6zH9M",
     "ingredients": [
@@ -8762,7 +8694,7 @@
     "category": "한식",
     "channel": "쿠키키친CookyKitchen",
     "channelUrl": "https://www.youtube.com/channel/UCGGdlC3XCJpRJd12-cqucqw",
-    "createdAt": 1794500025000,
+    "createdAt": 1797962859560,
     "fav": false,
     "id": "V5Xfdk4MmHk",
     "ingredients": [
@@ -8941,7 +8873,7 @@
     "category": "한식",
     "channel": "우리집맛선생",
     "channelUrl": "https://www.youtube.com/channel/UC8p5QzVhBRNSz_riw29KJgA",
-    "createdAt": 1794500024000,
+    "createdAt": 1797962858560,
     "fav": false,
     "id": "YpvSsg5BbqY",
     "ingredients": [
@@ -9037,7 +8969,7 @@
     "category": "양식",
     "channel": "김밀란",
     "channelUrl": "https://www.youtube.com/channel/UCUrb3rKWxPbKqFnXK8vMWwQ",
-    "createdAt": 1794500023000,
+    "createdAt": 1797962857560,
     "fav": false,
     "id": "Aa_pacCKsLU",
     "ingredients": [
@@ -9148,7 +9080,7 @@
     "category": "한식",
     "channel": "쿡피아 Cookpia",
     "channelUrl": "https://www.youtube.com/channel/UCyn7aoxdLNDZG2ZXXLoVCNQ",
-    "createdAt": 1794500022000,
+    "createdAt": 1797962856560,
     "fav": false,
     "id": "B5dF5Zc7cKo",
     "ingredients": [
@@ -9313,7 +9245,7 @@
     "category": "국·찌개",
     "channel": "오인스 saedek_oins",
     "channelUrl": "https://www.youtube.com/channel/UC0h83_gWSs2o70laV94_xSQ",
-    "createdAt": 1794500021000,
+    "createdAt": 1797962855560,
     "fav": false,
     "id": "oSTT1mo05U4",
     "ingredients": [
@@ -9406,7 +9338,7 @@
     "category": "양식",
     "channel": "Sara - Nutrient Matters",
     "channelUrl": "https://www.youtube.com/channel/UCJDFCU5YBxZKLRIuerFiFdA",
-    "createdAt": 1794500020000,
+    "createdAt": 1797962854560,
     "fav": false,
     "id": "vKh2ym0XLTY",
     "ingredients": [
@@ -9546,7 +9478,7 @@
     "category": "양식",
     "channel": "우리의식탁 W TABLE",
     "channelUrl": "https://www.youtube.com/channel/UCStb6xqP228XXUykrrY-_CQ",
-    "createdAt": 1794500019000,
+    "createdAt": 1797962853560,
     "fav": false,
     "id": "4Hw7q2Frb0o",
     "ingredients": [
@@ -9681,7 +9613,7 @@
     "category": "양식",
     "channel": "한신희",
     "channelUrl": "https://www.youtube.com/channel/UCtY_yQzDMksgisqdz0Dviqg",
-    "createdAt": 1794500018000,
+    "createdAt": 1797962852560,
     "fav": false,
     "id": "wZArFFjEweU",
     "ingredients": [
@@ -9820,7 +9752,7 @@
     "category": "일식",
     "channel": "CombleTV",
     "channelUrl": "https://www.youtube.com/channel/UCKNHPabDTb61BGZZOxP6Epw",
-    "createdAt": 1794500017000,
+    "createdAt": 1797962851560,
     "fav": false,
     "id": "4UrqN-HYpVw",
     "ingredients": [
@@ -9947,7 +9879,7 @@
     "category": "한식",
     "channel": "은마이테이블 eunmytable",
     "channelUrl": "https://www.youtube.com/channel/UCMDj1XH9SFtG9kK1JDfLeyw",
-    "createdAt": 1794500016000,
+    "createdAt": 1797962850560,
     "fav": false,
     "id": "FSBwZqtZ9tc",
     "ingredients": [
@@ -10053,7 +9985,7 @@
     "category": "양식",
     "channel": "꾹레시피",
     "channelUrl": "https://www.youtube.com/channel/UCLXNd7TA72f9LpJF89w1Ulg",
-    "createdAt": 1794500015000,
+    "createdAt": 1797962849560,
     "fav": false,
     "id": "fQ_X4q4SppM",
     "ingredients": [
@@ -10150,7 +10082,7 @@
     "category": "양식",
     "channel": "아빠막요리 K-Daddy's cuisine",
     "channelUrl": "https://www.youtube.com/channel/UCOerf_KQyVx55Ex0z90yxZw",
-    "createdAt": 1794500014000,
+    "createdAt": 1797962848560,
     "fav": false,
     "id": "tzT2nWpHiRs",
     "ingredients": [
@@ -10249,7 +10181,7 @@
     "category": "양식",
     "channel": "둥둥 테이블",
     "channelUrl": "https://www.youtube.com/channel/UCgf446-k4DSVjdemchsCMUg",
-    "createdAt": 1794500013000,
+    "createdAt": 1797962847560,
     "fav": false,
     "id": "7bYUSeQxn8w",
     "ingredients": [
@@ -10340,7 +10272,7 @@
     "category": "양식",
     "channel": "투써니 Two Sunny",
     "channelUrl": "https://www.youtube.com/channel/UCt1VkIX1XUC9kEoIErOtJsA",
-    "createdAt": 1794500012000,
+    "createdAt": 1797962846560,
     "fav": false,
     "id": "QkuLP4ypqvg",
     "ingredients": [
@@ -10520,7 +10452,7 @@
     "category": "한식",
     "channel": "다름이네 (다름TV)",
     "channelUrl": "https://www.youtube.com/channel/UCwXzB9TWsJevoIxW2ISq30A",
-    "createdAt": 1794500011000,
+    "createdAt": 1797962845560,
     "fav": false,
     "id": "KPmDNVXV-0U",
     "ingredients": [
@@ -10640,7 +10572,7 @@
     "category": "국·찌개",
     "channel": "김밥실",
     "channelUrl": "https://www.youtube.com/channel/UCyGCOkvhDlUaVjn8ee_hO1g",
-    "createdAt": 1794500010000,
+    "createdAt": 1797962844560,
     "fav": false,
     "id": "eKffo3Yn8SQ",
     "ingredients": [
@@ -10754,7 +10686,7 @@
     "category": "국·찌개",
     "channel": "김밥실",
     "channelUrl": "https://www.youtube.com/channel/UCyGCOkvhDlUaVjn8ee_hO1g",
-    "createdAt": 1794500009000,
+    "createdAt": 1797962843560,
     "fav": false,
     "id": "gFv4kNK8yEw",
     "ingredients": [
@@ -10875,7 +10807,7 @@
     "category": "양식",
     "channel": "여보어때",
     "channelUrl": "https://www.youtube.com/channel/UCXLLaK4OTiH-bcEFw3UADdw",
-    "createdAt": 1794500008000,
+    "createdAt": 1797962842560,
     "fav": false,
     "id": "MlxyC9bxqRM",
     "ingredients": [
@@ -10988,7 +10920,7 @@
     "category": "한식",
     "channel": "가을이좋아",
     "channelUrl": "https://www.youtube.com/channel/UCwyipgCDw6hay-97SPQq31Q",
-    "createdAt": 1794500007000,
+    "createdAt": 1797962841560,
     "fav": false,
     "id": "H__eSj-1lGs",
     "ingredients": [
@@ -11086,7 +11018,7 @@
     "category": "한식",
     "channel": "엄마표요리Mom'S Cooking",
     "channelUrl": "https://www.youtube.com/channel/UCG6I6NdRq2xqK7xrgMolnkQ",
-    "createdAt": 1794500006000,
+    "createdAt": 1797962840560,
     "fav": false,
     "id": "d64KT96pLnc",
     "ingredients": [
@@ -11182,7 +11114,7 @@
     "category": "한식",
     "channel": "마싯군 썰맨",
     "channelUrl": "https://www.youtube.com/channel/UCl_pVKZ4I6lWwyPdUfZTBEQ",
-    "createdAt": 1794500005000,
+    "createdAt": 1797962839560,
     "fav": false,
     "id": "5718bGlGNfQ",
     "ingredients": [
@@ -11304,7 +11236,7 @@
     "category": "한식",
     "channel": "1분요리 뚝딱이형",
     "channelUrl": "https://www.youtube.com/channel/UC0htUSwcxfSGNfK_5Q28JkA",
-    "createdAt": 1794500004000,
+    "createdAt": 1797962838560,
     "fav": false,
     "id": "7uj3lp3MrWQ",
     "ingredients": [
@@ -11452,7 +11384,7 @@
     "category": "국·찌개",
     "channel": "먹어보감",
     "channelUrl": "https://www.youtube.com/channel/UCGCsSXYl7pY7O1U9J7OAEDw",
-    "createdAt": 1794500003000,
+    "createdAt": 1797962837560,
     "fav": false,
     "id": "bOhvsyDDEZM",
     "ingredients": [
@@ -11573,7 +11505,7 @@
     "category": "양식",
     "channel": "쓸모집_쓸모 있는 살림 모음Zip",
     "channelUrl": "https://www.youtube.com/channel/UCGw1DUgI4zrjujJPh5zt-Tw",
-    "createdAt": 1794500002000,
+    "createdAt": 1797962836560,
     "fav": false,
     "id": "A1xa6DgnHQo",
     "ingredients": [
@@ -11696,7 +11628,7 @@
     "category": "한식",
     "channel": "김밥실",
     "channelUrl": "https://www.youtube.com/channel/UCyGCOkvhDlUaVjn8ee_hO1g",
-    "createdAt": 1794500001000,
+    "createdAt": 1797962835560,
     "fav": false,
     "id": "I1kxPh69ccQ",
     "ingredients": [
@@ -11803,7 +11735,7 @@
     "category": "일식",
     "channel": "희원홈",
     "channelUrl": "https://www.youtube.com/channel/UCJcdVZn_GBRl-a4XaS-XtDA",
-    "createdAt": 1794500000000,
+    "createdAt": 1797962834560,
     "fav": false,
     "id": "ij_abXOmAdY",
     "ingredients": [
@@ -11952,7 +11884,7 @@
     "category": "한식",
     "channel": "킴서울 Kimseoul",
     "channelUrl": "https://www.youtube.com/channel/UCokVA1lCR_ZsieE8xx5f8hw",
-    "createdAt": 1794499999000,
+    "createdAt": 1797962833560,
     "fav": false,
     "id": "PlLBBlFEmLg",
     "videoId": "PlLBBlFEmLg",
@@ -12086,5 +12018,102 @@
     ],
     "updatedAt": 1794500000000,
     "playlistOrder": 102
+  },
+  {
+    "category": "양식",
+    "channel": "꾸러미",
+    "channelUrl": "https://www.youtube.com/channel/UCBwCh5s5f6P58O6F9SkZUjw",
+    "createdAt": 1797962832560,
+    "fav": false,
+    "id": "gOViJyuVGWQ",
+    "ingredients": [
+      {
+        "amount": "1컵",
+        "group": "드레싱",
+        "name": "올리브오일"
+      },
+      {
+        "amount": "1작은술",
+        "group": "드레싱",
+        "name": "마늘"
+      },
+      {
+        "amount": "3작은술",
+        "group": "드레싱",
+        "name": "꿀"
+      },
+      {
+        "amount": "3작은술",
+        "group": "드레싱",
+        "name": "레몬즙"
+      },
+      {
+        "amount": "1작은술",
+        "group": "드레싱",
+        "name": "디종 머스터드"
+      },
+      {
+        "amount": "2작은술 (영상 확인)",
+        "group": "드레싱",
+        "name": "소금"
+      },
+      {
+        "amount": "",
+        "group": "샐러드",
+        "name": "루꼴라"
+      },
+      {
+        "amount": "",
+        "group": "샐러드",
+        "name": "파르미지아노 치즈"
+      },
+      {
+        "amount": "",
+        "group": "샐러드",
+        "name": "사과"
+      },
+      {
+        "amount": "",
+        "group": "샐러드",
+        "name": "블루베리"
+      },
+      {
+        "amount": "",
+        "group": "샐러드",
+        "name": "견과류"
+      }
+    ],
+    "memo": "",
+    "needsReview": false,
+    "reviewNote": "",
+    "servings": null,
+    "steps": [
+      {
+        "text": "드레싱 재료를 모두 섞어요.",
+        "timerMin": null,
+        "tip": null,
+        "ts": "0:00"
+      },
+      {
+        "text": "파르미지아노 치즈를 강판에 갈고 사과를 썰어요.",
+        "timerMin": null,
+        "tip": null,
+        "ts": "0:10"
+      },
+      {
+        "text": "루꼴라, 사과, 블루베리, 견과류, 치즈를 담고 드레싱을 뿌려요.",
+        "timerMin": null,
+        "tip": null,
+        "ts": "0:15"
+      }
+    ],
+    "thumb": "thumbs/gOViJyuVGWQ.jpg",
+    "time": "약 10분",
+    "tips": [],
+    "title": "강주은 사과 루꼴라 샐러드",
+    "updatedAt": 1794499957000,
+    "url": "https://youtu.be/gOViJyuVGWQ",
+    "videoId": "gOViJyuVGWQ",
+    "playlistOrder": 103
   }
 ]
